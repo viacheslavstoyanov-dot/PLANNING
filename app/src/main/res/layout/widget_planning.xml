@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:id="@+id/header" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="PLANNING" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="19sp" />
+        <TextView android:id="@+id/widget_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#D8ECCE" android:textSize="12sp" android:text="0/0" />
+    </LinearLayout>
+    <TextView android:id="@+id/widget_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Завдання на сьогодні" android:textColor="#AECDC0" android:textSize="12sp" android:layout_marginBottom="4dp"/>
+    <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:max="100" android:progress="0" android:progressTint="#C2E489" android:progressBackgroundTint="#477063" />
+    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:textColor="#DAE9D6" android:textSize="14sp" android:text="Немає активних завдань" />
+
+    <LinearLayout android:id="@+id/row_0" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/widget_row_bg" android:paddingHorizontal="5dp" android:visibility="gone">
+        <TextView android:id="@+id/check_0" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="□" android:textColor="#DAE9D6" android:textSize="24sp" android:contentDescription="Виконати завдання" />
+        <LinearLayout android:id="@+id/item_0" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical">
+            <TextView android:id="@+id/title_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:singleLine="true" android:ellipsize="end"/>
+            <TextView android:id="@+id/meta_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#AECDC0" android:textSize="11sp" android:singleLine="true" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/row_1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/widget_row_bg" android:paddingHorizontal="5dp" android:visibility="gone">
+        <TextView android:id="@+id/check_1" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="□" android:textColor="#DAE9D6" android:textSize="24sp" android:contentDescription="Виконати завдання" />
+        <LinearLayout android:id="@+id/item_1" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical">
+            <TextView android:id="@+id/title_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:singleLine="true" android:ellipsize="end"/>
+            <TextView android:id="@+id/meta_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#AECDC0" android:textSize="11sp" android:singleLine="true" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/row_2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/widget_row_bg" android:paddingHorizontal="5dp" android:visibility="gone">
+        <TextView android:id="@+id/check_2" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="□" android:textColor="#DAE9D6" android:textSize="24sp" android:contentDescription="Виконати завдання" />
+        <LinearLayout android:id="@+id/item_2" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical">
+            <TextView android:id="@+id/title_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:singleLine="true" android:ellipsize="end"/>
+            <TextView android:id="@+id/meta_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#AECDC0" android:textSize="11sp" android:singleLine="true" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/row_3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/widget_row_bg" android:paddingHorizontal="5dp" android:visibility="gone">
+        <TextView android:id="@+id/check_3" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="□" android:textColor="#DAE9D6" android:textSize="24sp" android:contentDescription="Виконати завдання" />
+        <LinearLayout android:id="@+id/item_3" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical">
+            <TextView android:id="@+id/title_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:singleLine="true" android:ellipsize="end"/>
+            <TextView android:id="@+id/meta_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#AECDC0" android:textSize="11sp" android:singleLine="true" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/row_4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/widget_row_bg" android:paddingHorizontal="5dp" android:visibility="gone">
+        <TextView android:id="@+id/check_4" android:layout_width="42dp" android:layout_height="match_parent" android:gravity="center" android:text="□" android:textColor="#DAE9D6" android:textSize="24sp" android:contentDescription="Виконати завдання" />
+        <LinearLayout android:id="@+id/item_4" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center_vertical">
+            <TextView android:id="@+id/title_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:singleLine="true" android:ellipsize="end"/>
+            <TextView android:id="@+id/meta_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#AECDC0" android:textSize="11sp" android:singleLine="true" android:ellipsize="end"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="46dp" android:orientation="horizontal" android:layout_marginTop="7dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/add" android:layout_width="48dp" android:layout_height="match_parent" android:gravity="center" android:text="+" android:textSize="26sp" android:textColor="#D8ECCE" android:contentDescription="Додати завдання" />
+        <LinearLayout android:id="@+id/voice" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center" android:orientation="horizontal" android:background="@drawable/widget_button">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_mic" android:contentDescription="Мікрофон"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Голосом" android:textColor="#173D32" android:textStyle="bold" android:textSize="13sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/open" android:layout_width="48dp" android:layout_height="match_parent" android:gravity="center" android:text="↗" android:textSize="24sp" android:textColor="#D8ECCE" android:contentDescription="Відкрити планувальник" />
+    </LinearLayout>
+</LinearLayout>

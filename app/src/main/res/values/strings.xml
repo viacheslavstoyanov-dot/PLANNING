@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PLANNING</string>
+    <string name="widget_description">Планувальник завдань: список, голосове введення, виконання та нагадування</string>
+</resources>
