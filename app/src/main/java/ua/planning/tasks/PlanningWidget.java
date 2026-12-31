@@ -56,7 +56,8 @@ public final class PlanningWidget extends AppWidgetProvider {
             v.setViewVisibility(ROW[j],View.VISIBLE);
             v.setTextViewText(TITLE[j],t.title);
             v.setTextViewText(META[j],t.compactMeta());
-            v.setTextColor(META[j], t.priority==Task.URGENT ? Color.rgb(255,177,165) : t.priority==Task.HIGH ? Color.rgb(255,215,153) : Color.rgb(174,205,192));
+            // Priority remains explicit in compactMeta; keep every state in the monochrome palette.
+            v.setTextColor(META[j], t.priority==Task.URGENT ? Color.WHITE : t.priority==Task.HIGH ? Color.rgb(238,238,238) : Color.rgb(220,220,220));
             v.setContentDescription(CHECK[j],"Виконати: "+t.title);
             v.setOnClickPendingIntent(CHECK[j],Reminder.done(c,t.id));
             v.setOnClickPendingIntent(ITEM[j],Reminder.open(c,MainActivity.EDIT,t.id));
